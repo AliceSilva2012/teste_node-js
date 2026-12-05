@@ -110,7 +110,7 @@ Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga
    http://localhost:3000 
    ```
 
-- Opcional: Para executar a versão CLI (v1):
+   Opcional: Para executar a versão CLI (v1):
    ```bash
    node index.js
    ```
