@@ -119,25 +119,19 @@ Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga
 
 ## 📁 Estrutura de Arquivos
 
-```mermaid
-graph TD
-    A[teste_node-js] --> B[.github/workflows/node.js.yml]
-    A --> C[public/]
-    A --> D[src/]
-    A --> E[index.js]
-    A --> F[package.json]
-    A --> G[.gitignore]
-
-    C --> C1[index.html]
-    C --> C2[style.css]
-    C --> C3[script.js]
-
-    D --> D1[server.js]
-    D --> D2[person.js]
-
-    style B fill:#2088ff,stroke:#fff,stroke-width:2px,color:#fff
-    style C fill:#e34f26,stroke:#fff,stroke-width:2px,color:#fff
-    style D fill:#6da55f,stroke:#fff,stroke-width:2px,color:#fff
-    style E fill:#f7df1e,stroke:#333,stroke-width:2px,color:#000
-    style F fill:#6da55f,stroke:#fff,stroke-width:2px,color:#fff
+```text
+teste_node-js/
+├── .github/
+│   └── workflows/
+│       └── node.js.yml
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+├── src/
+│   ├── server.js
+│   └── person.js
+├── index.js
+├── package.json
+└── .gitignore
 ```
