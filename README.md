@@ -69,7 +69,7 @@ Abaixo está o caminho dos dados entre o navegador (`public/`) e o servidor Node
   - Expressões Regulares (Regex) e manipulação de strings.
 - **HTML5 & CSS3:** Estruturação semântica e layout de terminal estilizado com Flexbox.
 - **GitHub Actions:** Pipeline de CI para validação automatizada do projeto.
-- **Git & GitHub:** Controle de versão com branches (`main`, `v2`) e releases semânticas (`v1.0.0`, `v2.0.0`).
+- **Git & GitHub:** Controle de versão com branches (`main`, `v1` e `v2`) e releases semânticas (`v1.0.0`, `v2.0.0`).
 
 ---
 
