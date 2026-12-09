@@ -25,7 +25,8 @@ Além disso, o repositório mantém a versão original via terminal (`index.js`)
 
 ## ⚙️ Funcionalidades
 
-- **Reinicialização da conversa:** permite iniciar novamente o fluxo de interação sem precisar atualizar a página.
+- **Interface Web Estilo Terminal:** Janela interativa no navegador para coletar o nome e a idade do usuário.
+- **Reinicialização da conversa:** Permite iniciar novamente o fluxo de interação sem precisar atualizar a página.
 - **Servidor Express.js:** Entrega os arquivos estáticos da pasta `public/` e expõe rotas (`POST /api/nome` e `POST /api/idade`) que processam as entradas no back-end.
 - **Orientação a Objetos (POO):** Classe `Person` modularizada em `src/person.js`, responsável por instanciar o usuário e executar o método `sayName()`.
 - **Validação e Sanitização de Inputs:** Remoção de espaços extras com `.trim()` e extração exclusiva de dígitos numéricos na idade com Regex (`replace(/\D/g, '')`).
@@ -43,7 +44,7 @@ O projeto utiliza uma arquitetura dividida em duas camadas principais:
 
 ---
 
-## 📊 Estrutura de Fluxo do Sistema 
+## 📊 Estrutura de Fluxo do Sistema
 
 Abaixo está o caminho dos dados entre o navegador (`public/`) e o servidor Node.js (`src/`) durante a execução:
 
@@ -68,15 +69,18 @@ Abaixo está o caminho dos dados entre o navegador (`public/`) e o servidor Node
   - Expressões Regulares (Regex) e manipulação de strings.
 - **HTML5 & CSS3:** Estruturação semântica e layout de terminal estilizado com Flexbox.
 - **GitHub Actions:** Pipeline de CI para validação automatizada do projeto.
-- **Git & GitHub:** Controle de versão com branches (`main`, `v2`) e releases semânticas (`v1.0.0`, `v2.0.0`).
+- **Git & GitHub:** Controle de versão com branches (`main`, `v1` e `v2`) e releases semânticas (`v1.0.0`, `v2.0.0`).
 
 ---
 
 ## 🚀 Como Executar o Projeto Localmente
 
+Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga os passos abaixo:
+
 ### Pré-requisitos
 - [Node.js](https://nodejs.org/) instalado (versão 18.x ou superior recomendada).
 - [Git](https://git-scm.com) instalado na máquina.
+- Um editor de código como o [VS Code](https://code.visualstudio.com/).
 
 ### ☕ Passo a Passo
 
@@ -101,38 +105,28 @@ Abaixo está o caminho dos dados entre o navegador (`public/`) e o servidor Node
    ```
 
 5. **Acesse no navegador:**
-   O link **HTTP** abaixo serve apenas de exemplo, o link real será dado no terminal do seu editor de código
+   O link HTTP abaixo serve apenas de exemplo, o link real será dado no terminal do seu editor de código:
    ```bash
    http://localhost:3000 
-   ```
-   **Opcional: Para executar a versão CLI (v1):**
-   ```bash
-   node index.js
    ```
 
 ---
 
 ## 📁 Estrutura de Arquivos
 
-```mermaid
-graph TD
-    A[teste_node-js] --> B[.github/workflows/node.js.yml]
-    A --> C[public/]
-    A --> D[src/]
-    A --> E[index.js]
-    A --> F[package.json]
-    A --> G[.gitignore]
-
-    C --> C1[index.html]
-    C --> C2[style.css]
-    C --> C3[script.js]
-
-    D --> D1[server.js]
-    D --> D2[person.js]
-
-    style B fill:#2088ff,stroke:#fff,stroke-width:2px,color:#fff
-    style C fill:#e34f26,stroke:#fff,stroke-width:2px,color:#fff
-    style D fill:#6da55f,stroke:#fff,stroke-width:2px,color:#fff
-    style E fill:#f7df1e,stroke:#333,stroke-width:2px,color:#000
-    style F fill:#6da55f,stroke:#fff,stroke-width:2px,color:#fff
+```text
+teste_node-js/
+├── .github/
+│   └── workflows/
+│       └── node.js.yml
+├── public/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+├── src/
+│   ├── server.js
+│   └── person.js
+├── index.js
+├── package.json
+└── .gitignore
 ```
