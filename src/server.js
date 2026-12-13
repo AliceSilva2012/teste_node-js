@@ -5,8 +5,14 @@ const { Person } = require('./person.js'); //caminha da classe Person que ta den
 const app = express();
 const PORT = 3000; //a porta que o servidor vai rodar
 
+const pastaPublic = path.join(__dirname, '../public');
+
 app.use(express.json()); //middleware para interpretar o corpo das requisições como JSON (ja que o terminal do vscode é diferente de um feito no navegador)
-app.use(express.static(path.join(__dirname, '../public')));
+app.use(express.static(pastaPublic));
+
+app.get('/', (req, res) => {
+    res.sendFile(path.join(pastaPublic, 'index.html'));
+});
 
 // Rota que valida o nome e chama pessoa.sayName()
 app.post('/api/nome', (req, res) => {
@@ -46,6 +52,10 @@ app.post('/api/idade', (req, res) => {
         ]});
 });
 
-app.listen(PORT, () => {
-    console.log(`Terminal rodando em http://localhost:${PORT}`);
-});
+if (!process.env.VERCEL) {
+    app.listen(PORT, () => {
+        console.log(`Terminal rodando em http://localhost:${PORT}`);
+    });
+}
+
+module.exports = app;
