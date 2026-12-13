@@ -73,6 +73,12 @@ Abaixo está o caminho dos dados entre o navegador (`public/`) e o servidor Node
 
 ---
 
+## 🌎 Teste meu projeto no seu navegador!
+
+- **🔗 Conversa com Terminal:** [VEJA ESTE PROJETO NO SEU NAVEGADOR!](https://conversacomterminal.vercel.app)
+
+---
+
 ## 🚀 Como Executar o Projeto Localmente
 
 Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga os passos abaixo:
