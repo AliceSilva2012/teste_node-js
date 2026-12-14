@@ -35,6 +35,25 @@ Além disso, o repositório mantém a versão original via terminal (`index.js`)
 
 ---
 
+## 📸 Demonstração das Funcionalidades
+
+### 1. Interface Visual de Terminal & Entrada de Nome (`POST /api/nome`)
+A tela inicial carrega uma janela estilizada de console interativo (`public/index.html` e `style.css`) e aguarda o usuário digitar seu nome. Ao pressionar `Enter`, o `public/script.js` envia o valor via **Fetch API** para a rota `POST /api/nome`, onde o back-end instancia a classe `Person` (`src/person.js`) com `.trim()` e retorna a saudação executando o método `sayName()`.
+
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/93fb207f-c83b-464e-afb2-44ad82f3ac33" />
+
+### 2. Validação Numérica de Idade (`POST /api/idade`) & Mensagem Final
+Na segunda etapa do fluxo, o terminal solicita a idade e dispara os dados para a rota `POST /api/idade`. No servidor (`src/server.js`), uma Expressão Regular (`replace(/\D/g, '')`) sanitiza a entrada extraindo apenas os dígitos numéricos antes de exibir a mensagem personalizada de boas-vindas na tela.
+
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/3459dced-30b0-434f-afe3-974d966d6be3" />
+
+### 3. Reinicialização da Conversa sem Reload
+Ao concluir o atendimento, o usuário pode reiniciar o fluxo interativo diretamente pela interface, limpando o estado atual do terminal e iniciando uma nova sessão com a classe `Person` sem precisar recarregar a página no navegador.
+
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/908023c8-6beb-4154-9246-772a0deb468a" />
+
+---
+
 ## 🏗️ Arquitetura
 
 O projeto utiliza uma arquitetura dividida em duas camadas principais:
