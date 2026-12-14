@@ -145,8 +145,6 @@ Este projeto foi desenvolvido com o auxílio de Inteligência Artificial (**Goog
 
 ## 📁 Estrutura de Arquivos
 
-## 📁 Estrutura de Arquivos
-
 ```text
 teste_node-js/
 ├── .github/
