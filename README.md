@@ -29,17 +29,6 @@ Além da lógica de back-end, o projeto conta com integração contínua configu
 
 ---
 
-## 📸 Demonstração do Fluxo
-
-🔗 **[Testar Aplicação Online](https://SEU-LINK-DA-VERCEL.vercel.app)**
-
-| 1. Início da Conversa | 2. Envio dos Dados | 3. Resposta do Servidor (`Person`) |
-| :---: | :---: | :---: |
-| <img width="260" alt="Passo 1" src="LINK-PRINT-1" /> | <img width="260" alt="Passo 2" src="LINK-PRINT-2" /> | <img width="260" alt="Passo 3" src="LINK-PRINT-3" /> |
-| *O terminal web inicia aguardando o nome.* | *Usuário digita o nome e a idade na interface.* | *O back-end Express processa e retorna a saudação.* |
-
----
-
 ## 📊 Estrutura de Fluxo do Sistema
 
 Abaixo está o formato de como os dados são processados e manipulados durante a execução do programa:
