@@ -137,21 +137,29 @@ Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga
 
 ---
 
+## 🤖 Desenvolvimento & Suporte com IA
+
+Este projeto foi desenvolvido com o auxílio de Inteligência Artificial (**Google Gemini Pro**) como ferramenta de apoio técnico durante a evolução da **v1 (CLI)** para a **v2 (Full-Stack)**, auxiliando na arquitetura cliente-servidor com Express.js, configuração de deploy serverless na Vercel e estruturação da documentação.
+
+---
+
+## 📁 Estrutura de Arquivos
+
 ## 📁 Estrutura de Arquivos
 
 ```text
 teste_node-js/
 ├── .github/
 │   └── workflows/
-│       └── node.js.yml
-├── public/
-│   ├── index.html
-│   ├── style.css
-│   └── script.js
-├── src/
-│   ├── server.js
-│   └── person.js
-├── index.js
-├── package.json
-└── .gitignore
+│       └── node.js.yml      # Pipeline de CI/CD no GitHub Actions (testa nas versões 18, 20 e 22 do Node)
+├── public/                  # Camada Front-end (arquivos estáticos servidos pelo Express)
+│   ├── index.html           # Estrutura HTML da janela de terminal interativo
+│   ├── style.css            # Estilização visual do console e layout Flexbox
+│   └── script.js            # Captura de eventos, manipulação do DOM e requisições Fetch API
+├── src/                     # Camada Back-end (servidor e regras de negócio)
+│   ├── server.js            # Servidor Express com rotas POST (/api/nome e /api/idade)
+│   └── person.js            # Classe Person (POO) com construtor e método sayName()
+├── index.js                 # Versão original CLI via terminal usando o módulo nativo node:readline
+├── package.json             # Dependências (Express), scripts e metadados do projeto
+└── .gitignore               # Arquivos e pastas ignorados pelo Git (ex: node_modules)
 ```
