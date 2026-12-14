@@ -128,6 +128,10 @@ Caso queira clonar o projeto e rodar o código diretamente na sua máquina, siga
    ```bash
    node src/server.js
    ```
+   ```bash
+   # Ou, para testar a versão clássica via terminal (v1):
+node index.js
+   ```
 
 5. **Acesse no navegador:**
    O link HTTP abaixo serve apenas de exemplo, o link real será dado no terminal do seu editor de código:
