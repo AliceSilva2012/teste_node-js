@@ -10,6 +10,7 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 [![Node.js CI](https://github.com/AliceSilva2012/teste_node-js/actions/workflows/node.js.yml/badge.svg)](https://github.com/AliceSilva2012/teste_node-js/actions/workflows/node.js.yml)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Acessar_Site-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://conversacomterminal.vercel.app)
 
 > Uma aplicação interativa em Node.js com Orientação a Objetos que evoluiu de uma ferramenta de linha de comando (CLI) na **v1** para uma **interface visual de terminal no navegador (v2)** servida com Express.js.
 
@@ -32,6 +33,20 @@ Além disso, o repositório mantém a versão original via terminal (`index.js`)
 - **Validação e Sanitização de Inputs:** Remoção de espaços extras com `.trim()` e extração exclusiva de dígitos numéricos na idade com Regex (`replace(/\D/g, '')`).
 - **Compatibilidade CLI (v1):** Mantém o modo clássico via linha de comando utilizando o módulo nativo `node:readline`.
 - **Integração Contínua (CI):** Verificação automatizada de build e execução via GitHub Actions.
+
+---
+
+## 🧠 Fluxo da Arquitetura
+
+```mermaid
+flowchart LR
+    A[👤 Usuário] -->|Nome / Idade| B[💻 Terminal Web]
+    B -->|POST /api/nome| C[⚙️ Servidor Express]
+    C -->|new Person| D[🧩 src/person.js]
+    D -->|sayName| C
+    B -->|POST /api/idade| C
+    C -->|Regex dígitos| B
+```
 
 ---
 
