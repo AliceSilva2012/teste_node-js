@@ -164,3 +164,9 @@ teste_node-js/
 ├── package.json             # Dependências (Express), scripts e metadados do projeto
 └── .gitignore               # Arquivos e pastas ignorados pelo Git (ex: node_modules)
 ```
+
+---
+
+<div align="center">
+  <p>Gostou? Deixa uma estrela no repositório! ⭐️</p>
+</div>
